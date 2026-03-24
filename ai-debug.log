@@ -1,0 +1,75 @@
+[2026-03-23T09:39:37.613Z] Flashcard transaction succeeded {"ids":["20260323173937-ubyaley"]}
+[2026-03-23T09:42:42.529Z] AI explain started {"word":"speculation","model":"gpt-5-mini","baseUrl":"https://api.moleapi.com/v1/chat/completions","mode":"chat_completions"}
+[2026-03-23T09:42:46.724Z] AI raw response received {"outputPreview":"{\"analysis\":\"名词，指对宗教问题的理论性推测或思辨（即对信仰、教义等进行猜想和哲学性思考）。\",\"chinese_meaning\":\"关于宗教问题的推测/思辨\"}"}
+[2026-03-23T09:42:46.725Z] AI explain succeeded {"word":"speculation","chinese_meaning":"关于宗教问题的推测/思辨","analysis":"名词，指对宗教问题的理论性推测或思辨（即对信仰、教义等进行猜想和哲学性思考）。"}
+[2026-03-23T09:47:54.148Z] AI explain started {"word":"teacher","model":"gpt-5-mini","baseUrl":"https://api.moleapi.com/v1/chat/completions","mode":"chat_completions"}
+[2026-03-23T09:48:00.157Z] AI raw response received {"outputPreview":"{\"analysis\":\"名词，指教导或指导他的人；在句中表示他的导师/老师，提供信息或提示的人。\",\"chinese_meaning\":\"老师；导师（教导他的人）\"}"}
+[2026-03-23T09:48:00.165Z] AI explain succeeded {"word":"teacher","chinese_meaning":"老师；导师（教导他的人）","analysis":"名词，指教导或指导他的人；在句中表示他的导师/老师，提供信息或提示的人。"}
+[2026-03-23T13:28:06.774Z] AI explain started {"word":"intricate","model":"gpt-5-mini","baseUrl":"https://api.moleapi.com/v1/chat/completions","mode":"chat_completions"}
+[2026-03-23T13:28:14.268Z] AI raw response received {"outputPreview":"{\"analysis\":\"形容词，修饰“development and analysis”，指展开与分析结构复杂、细节繁多且处理得很精细。\",\"chinese_meaning\":\"错综复杂且精细的\"}"}
+[2026-03-23T13:28:14.277Z] AI explain succeeded {"word":"intricate","chinese_meaning":"错综复杂且精细的","analysis":"形容词，修饰“development and analysis”，指展开与分析结构复杂、细节繁多且处理得很精细。"}
+[2026-03-23T13:28:58.646Z] AI explain started {"word":"intrigue","model":"gpt-5-mini","baseUrl":"https://api.moleapi.com/v1/chat/completions","mode":"chat_completions"}
+[2026-03-23T13:29:03.194Z] AI raw response received {"outputPreview":"{\"analysis\":\"此处为名词，指宫廷内的阴谋或权力斗争，强调秘密策划和诡计。\",\"chinese_meaning\":\"宫廷阴谋；权力斗争的秘密策划\"}"}
+[2026-03-23T13:29:03.201Z] AI explain succeeded {"word":"intrigue","chinese_meaning":"宫廷阴谋；权力斗争的秘密策划","analysis":"此处为名词，指宫廷内的阴谋或权力斗争，强调秘密策划和诡计。"}
+[2026-03-23T13:37:52.482Z] AI explain started {"word":"seminal","model":"gpt-5-mini","baseUrl":"https://api.moleapi.com/v1/chat/completions","mode":"chat_completions"}
+[2026-03-23T13:37:59.367Z] AI raw response received {"outputPreview":"{\"analysis\":\"形容词，指该成就是科幻领域的开创性、奠基性作品，对后世影响深远。\",\"chinese_meaning\":\"具有开创性、奠基性和深远影响的\"}"}
+[2026-03-23T13:37:59.374Z] AI explain succeeded {"word":"seminal","chinese_meaning":"具有开创性、奠基性和深远影响的","analysis":"形容词，指该成就是科幻领域的开创性、奠基性作品，对后世影响深远。"}
+[2026-03-23T13:38:20.184Z] AI explain started {"word":"intrigue","model":"gpt-5-mini","baseUrl":"https://api.moleapi.com/v1/chat/completions","mode":"chat_completions"}
+[2026-03-23T13:38:26.309Z] AI raw response received {"outputPreview":"{\"analysis\":\"名词，指宫廷内部为争权或保权而进行的暗中策划与权谋斗争。\",\"chinese_meaning\":\"宫廷权谋；暗中策划的政治阴谋或权力斗争。\"}"}
+[2026-03-23T13:38:26.317Z] AI explain succeeded {"word":"intrigue","chinese_meaning":"宫廷权谋；暗中策划的政治阴谋或权力斗争。","analysis":"名词，指宫廷内部为争权或保权而进行的暗中策划与权谋斗争。"}
+[2026-03-23T13:39:27.167Z] AI explain started {"word":"speculation","model":"gpt-5-mini","baseUrl":"https://api.moleapi.com/v1/chat/completions","mode":"chat_completions"}
+[2026-03-23T13:39:32.401Z] AI raw response received {"outputPreview":"{\"analysis\":\"名词，指对宗教问题的推测或思辨性讨论（提出假设、理论化的想法）。\",\"chinese_meaning\":\"关于宗教的推测、思辨或理论讨论\"}"}
+[2026-03-23T13:39:32.408Z] AI explain succeeded {"word":"speculation","chinese_meaning":"关于宗教的推测、思辨或理论讨论","analysis":"名词，指对宗教问题的推测或思辨性讨论（提出假设、理论化的想法）。"}
+[2026-03-23T13:40:30.416Z] AI explain started {"word":"twists","model":"gpt-5-mini","baseUrl":"https://api.moleapi.com/v1/chat/completions","mode":"chat_completions"}
+[2026-03-23T13:40:39.523Z] AI raw response received {"outputPreview":"{\"analysis\":\"名词复数，和“turns”构成固定短语“twists and turns”，指故事情节中的意外转折或曲折发展，使剧情保持新鲜。\",\"chinese_meaning\":\"（故事的）新转折；意外的发展/曲折\"}"}
+[2026-03-23T13:40:39.531Z] AI explain succeeded {"word":"twists","chinese_meaning":"（故事的）新转折；意外的发展/曲折","analysis":"名词复数，和“turns”构成固定短语“twists and turns”，指故事情节中的意外转折或曲折发展，使剧情保持新鲜。"}
+[2026-03-23T14:49:42.994Z] Flashcard transaction succeeded {"ids":["20260323224942-zp6hx9k"]}
+[2026-03-23T14:49:43.056Z] Flashcard transaction succeeded {"ids":["20260323224942-qxkqdy0"]}
+[2026-03-23T14:49:43.115Z] Flashcard transaction succeeded {"ids":["20260323224943-js8of36"]}
+[2026-03-23T15:22:06.743Z] AI explain started {"word":"confrontations","model":"gpt-5-mini","baseUrl":"https://api.moleapi.com/v1/chat/completions","mode":"chat_completions"}
+[2026-03-23T15:22:17.121Z] AI raw response received {"outputPreview":"{\"analysis\":\"名词（复数），指直接的对抗或对峙，这里指与宇宙的“最高智慧”发生的冲突或较量。\",\"chinese_meaning\":\"与……的对抗、对峙、冲突\"}"}
+[2026-03-23T15:22:17.122Z] AI explain succeeded {"word":"confrontations","chinese_meaning":"与……的对抗、对峙、冲突","analysis":"名词（复数），指直接的对抗或对峙，这里指与宇宙的“最高智慧”发生的冲突或较量。"}
+[2026-03-23T15:22:34.025Z] Flashcard riff add succeeded {"ids":["20260323232233-fmjtear"],"deckID":"20230218211946-2kw8jgx"}
+[2026-03-23T15:24:59.984Z] AI explain started {"word":"confrontations","model":"gpt-5-mini","baseUrl":"https://api.moleapi.com/v1/chat/completions","mode":"chat_completions"}
+[2026-03-23T15:25:07.215Z] AI raw response received {"outputPreview":"{\"analysis\":\"名词（复数），指与“宇宙至高智慧”发生的直接对抗或紧张遭遇，含冲突或较量之意。\",\"chinese_meaning\":\"与……的对抗、冲突或对峙\"}"}
+[2026-03-23T15:25:07.217Z] AI explain succeeded {"word":"confrontations","chinese_meaning":"与……的对抗、冲突或对峙","analysis":"名词（复数），指与“宇宙至高智慧”发生的直接对抗或紧张遭遇，含冲突或较量之意。"}
+[2026-03-23T15:30:00.370Z] AI explain started {"word":"twists","model":"gpt-5-mini","baseUrl":"https://api.moleapi.com/v1/chat/completions","mode":"chat_completions"}
+[2026-03-23T15:30:11.916Z] AI raw response received {"outputPreview":"{\"analysis\":\"名词，指故事情节中出人意料的转折或新发展，带来新意和惊喜。\",\"chinese_meaning\":\"（剧情）意外的转折或新变化\"}"}
+[2026-03-23T15:30:11.917Z] AI explain succeeded {"word":"twists","chinese_meaning":"（剧情）意外的转折或新变化","analysis":"名词，指故事情节中出人意料的转折或新发展，带来新意和惊喜。"}
+[2026-03-23T15:30:17.312Z] Flashcard riff add succeeded {"ids":["20260323233017-g44f8zp"],"deckID":"20230218211946-2kw8jgx"}
+[2026-03-23T16:05:00.750Z] AI explain rejected: missing API key
+[2026-03-23T16:08:43.810Z] AI explain rejected: missing API key
+[2026-03-23T16:08:45.550Z] AI explain rejected: missing API key
+[2026-03-23T16:10:44.423Z] Settings saved {"baseUrl":"https://api.moleapi.com/v1/chat/completions","model":"gpt-5-mini","hasApiKey":true,"aiTimeoutMs":30000,"flashcardDocPath":"/Lin-K/Flashcards","flashcardNotebookId":""}
+[2026-03-23T16:11:24.545Z] Settings saved {"baseUrl":"https://api.moleapi.com/v1/chat/completions","model":"gpt-5-mini","hasApiKey":true,"aiTimeoutMs":30000,"flashcardDocPath":"/Lin-K/Flashcards","flashcardNotebookId":"20260324000949-b2ug6sl"}
+[2026-03-23T16:11:40.702Z] AI explain started {"word":"cracked","model":"gpt-5-mini","baseUrl":"https://api.moleapi.com/v1/chat/completions","mode":"chat_completions"}
+[2026-03-23T16:11:49.035Z] AI raw response received {"outputPreview":"{\"analysis\":\"动词（过去式），表示把门掰/推开出一个足以放入消息筒的缝隙。\",\"chinese_meaning\":\"把门打开一条缝（以便放入消息筒）\"}"}
+[2026-03-23T16:11:49.038Z] AI explain succeeded {"word":"cracked","chinese_meaning":"把门打开一条缝（以便放入消息筒）","analysis":"动词（过去式），表示把门掰/推开出一个足以放入消息筒的缝隙。"}
+[2026-03-23T16:12:18.292Z] AI explain started {"word":"treachery","model":"gpt-5-mini","baseUrl":"https://api.moleapi.com/v1/chat/completions","mode":"chat_completions"}
+[2026-03-23T16:12:26.625Z] AI raw response received {"outputPreview":"{\"analysis\":\"名词，指对方屡次实施的背叛或欺骗；语气指责，表示说话者多次遇到这种不忠或奸诈行为。\",\"chinese_meaning\":\"背叛、奸诈或欺骗的行为\"}"}
+[2026-03-23T16:12:26.625Z] AI explain succeeded {"word":"treachery","chinese_meaning":"背叛、奸诈或欺骗的行为","analysis":"名词，指对方屡次实施的背叛或欺骗；语气指责，表示说话者多次遇到这种不忠或奸诈行为。"}
+[2026-03-23T16:12:46.556Z] Flashcard riff add succeeded {"ids":["20260324001246-uvjkbxz"],"deckID":"20230218211946-2kw8jgx"}
+[2026-03-23T16:12:46.779Z] Flashcard riff add succeeded {"ids":["20260324001246-hpnrc3q"],"deckID":"20230218211946-2kw8jgx"}
+[2026-03-23T16:13:47.072Z] Flashcard riff add succeeded {"ids":["20260324001346-vzn0ler"],"deckID":"20230218211946-2kw8jgx"}
+[2026-03-23T16:13:47.299Z] Flashcard riff add succeeded {"ids":["20260324001347-t5btkrr"],"deckID":"20230218211946-2kw8jgx"}
+[2026-03-23T16:25:38.311Z] AI explain started {"word":"baron","model":"gpt-5-mini","baseUrl":"https://api.moleapi.com/v1/chat/completions","mode":"chat_completions"}
+[2026-03-23T16:25:45.809Z] AI raw response received {"outputPreview":"{\"analysis\":\"名词，指贵族头衔，这里作为人物称呼（即Baron Harkonnen，角色的称号）\",\"chinese_meaning\":\"男爵（贵族头衔，作为对该角色的称呼）\"}"}
+[2026-03-23T16:25:45.810Z] AI explain succeeded {"word":"baron","chinese_meaning":"男爵（贵族头衔，作为对该角色的称呼）","analysis":"名词，指贵族头衔，这里作为人物称呼（即Baron Harkonnen，角色的称号）"}
+[2026-03-23T16:26:01.022Z] Flashcard riff add succeeded {"ids":["20260324002600-400nnzx"],"deckID":"20230218211946-2kw8jgx"}
+[2026-03-23T16:57:41.794Z] AI explain started {"word":"snapped","model":"gpt-5-mini","baseUrl":"https://api.moleapi.com/v1/chat/completions","mode":"chat_completions"}
+[2026-03-23T16:57:50.149Z] AI raw response received {"outputPreview":"{\"analysis\":\"动词过去式，表示以短促、尖厉或生气、不耐烦的语气说话。\",\"chinese_meaning\":\"厉声说；愤怒或不耐烦地回答\"}"}
+[2026-03-23T16:57:50.156Z] AI explain succeeded {"word":"snapped","chinese_meaning":"厉声说；愤怒或不耐烦地回答","analysis":"动词过去式，表示以短促、尖厉或生气、不耐烦的语气说话。"}
+[2026-03-23T16:58:00.580Z] Flashcard riff add succeeded {"ids":["20260324005800-7sqp2y4"],"deckID":"20230218211946-2kw8jgx"}
+[2026-03-23T16:58:00.881Z] Flashcard riff add succeeded {"ids":["20260324005800-0zvqoe9"],"deckID":"20230218211946-2kw8jgx"}
+[2026-03-23T17:44:44.337Z] AI explain started {"word":"reverend","model":"gpt-5-mini","baseUrl":"https://api.moleapi.com/v1/chat/completions","mode":"chat_completions"}
+[2026-03-23T17:44:57.933Z] AI raw response received {"outputPreview":"{\"analysis\":\"名词，头衔，用作对一位地位很高的女性宗教或修道领袖的尊称，此处指书中一位年长的女领袖。\",\"chinese_meaning\":\"（对女性神职者或修道长的尊称）女高级祭司/女修道院长\"}"}
+[2026-03-23T17:44:57.940Z] AI explain succeeded {"word":"reverend","chinese_meaning":"（对女性神职者或修道长的尊称）女高级祭司/女修道院长","analysis":"名词，头衔，用作对一位地位很高的女性宗教或修道领袖的尊称，此处指书中一位年长的女领袖。"}
+[2026-03-23T17:45:01.822Z] AI explain started {"word":"gown","model":"gpt-5-mini","baseUrl":"https://api.moleapi.com/v1/chat/completions","mode":"chat_completions"}
+[2026-03-23T17:45:08.583Z] AI raw response received {"outputPreview":"{\"analysis\":\"名词，指她穿着的长款罩袍，这里是宗教/礼仪性质的长袍。句中表示她把长袍的一道褶皱整理平整。\",\"chinese_meaning\":\"长袍；（宗教/礼仪用的）长款罩衣\"}"}
+[2026-03-23T17:45:08.591Z] AI explain succeeded {"word":"gown","chinese_meaning":"长袍；（宗教/礼仪用的）长款罩衣","analysis":"名词，指她穿着的长款罩袍，这里是宗教/礼仪性质的长袍。句中表示她把长袍的一道褶皱整理平整。"}
+[2026-03-23T17:45:17.172Z] AI explain started {"word":"interfere","model":"gpt-5-mini","baseUrl":"https://api.moleapi.com/v1/chat/completions","mode":"chat_completions"}
+[2026-03-23T17:45:22.865Z] AI raw response received {"outputPreview":"{\"analysis\":\"动词，常与 with 连用。此处意为不让个人感情妨碍或影响履行职责。\",\"chinese_meaning\":\"妨碍；影响（使…受到干扰）\"}"}
+[2026-03-23T17:45:22.873Z] AI explain succeeded {"word":"interfere","chinese_meaning":"妨碍；影响（使…受到干扰）","analysis":"动词，常与 with 连用。此处意为不让个人感情妨碍或影响履行职责。"}
+[2026-03-23T17:45:37.703Z] Flashcard riff add succeeded {"ids":["20260324014537-swg9z36"],"deckID":"20230218211946-2kw8jgx"}
+[2026-03-23T17:45:38.002Z] Flashcard riff add succeeded {"ids":["20260324014537-odxakc8"],"deckID":"20230218211946-2kw8jgx"}
+[2026-03-23T17:45:38.305Z] Flashcard riff add succeeded {"ids":["20260324014538-70dowun"],"deckID":"20230218211946-2kw8jgx"}

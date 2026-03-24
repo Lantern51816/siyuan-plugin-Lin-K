@@ -1,0 +1,37 @@
+{
+  "name": "Lin-K",
+  "author": "OpenAI Codex",
+  "url": "https://github.com/siyuan-note/plugin-sample-vite-svelte",
+  "version": "0.1.0",
+  "minAppVersion": "3.2.0",
+  "backends": [
+    "all"
+  ],
+  "frontends": [
+    "all"
+  ],
+  "displayName": {
+    "default": "Lin-K",
+    "en_US": "Lin-K",
+    "zh_CN": "Lin-K"
+  },
+  "description": {
+    "default": "A reading-based vocabulary trainer inside SiYuan",
+    "en_US": "A reading-based vocabulary trainer inside SiYuan",
+    "zh_CN": "在思源中使用的阅读式词汇学习插件"
+  },
+  "readme": {
+    "default": "README.md",
+    "en_US": "README.md",
+    "zh_CN": "README_zh_CN.md"
+  },
+  "funding": {
+    "custom": []
+  },
+  "keywords": [
+    "language learning",
+    "english",
+    "vocabulary",
+    "reading"
+  ]
+}
